@@ -67,10 +67,21 @@ The Power BI dashboard includes:
 
 ## 📌 Key Outcomes
 
-- Built a complete end-to-end analytics pipeline  
-- Applied real-world time-series forecasting techniques  
-- Transformed model outputs into business insights  
-- Developed storytelling through data visualization  
+📈 Key Insights
+
+- Wearable fitness trackers show highest projected growth (~118%)
+- Sleep optimization demonstrates strong upward trajectory
+- Intermittent fasting shows declining forecast trend
+- Mental health remains stable long-term segment
+
+
+💼 Business Application
+
+This analysis can support:
+- Product strategy decisions
+- Investment evaluation in health tech
+- Market trend identification
+- Demand forecasting for startups
 
 ---
 
@@ -85,3 +96,4 @@ The Power BI dashboard includes:
 
 **Shruti Birari**  
  Data Analyst | Python | Power BI | Time-Series Forecasting
+
