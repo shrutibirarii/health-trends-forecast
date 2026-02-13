@@ -1,0 +1,7 @@
+pandas
+numpy
+pytrends
+mysql-connector-python
+pmdarima
+matplotlib
+scikit-learn
